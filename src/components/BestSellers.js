@@ -23,5 +23,7 @@ const BestSellers = () => {
     </div>
   )
 }
+ 
+
 
 export default BestSellers;
